@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+cryptography
+scikit-learn
+pandas
+joblib
+streamlit
+requests
